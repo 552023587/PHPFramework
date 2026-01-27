@@ -6,7 +6,7 @@
 "time":             "2016-6-8",
 "license":          "MIT",
 "require": {
-     "phpunit/phpunit": "^4.2",
+     "phpunit/phpunit": "^8.5",
      "phpoffice/phpexcel": "~1.8.1",
 	 "curl/curl":"~1.4"
 },
